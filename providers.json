@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T16:44:22Z",
+  "updated_at": "2026-12-25T05:27:19Z",
   "source_url": "https://raw.githubusercontent.com/jeffkit/recursive-providers/main/providers.json",
   "providers": [
     {
@@ -11,6 +11,15 @@
       "anthropic_api_base": null,
       "default_model": "claude-sonnet-4-6",
       "models": [
+        {
+          "name": "claude-sonnet-5-6",
+          "context_window": 1000000,
+          "pricing": {
+            "input_per_million": 2.0,
+            "output_per_million": 10.0,
+            "cache_hit_input_per_million": 0.1
+          }
+        },
         {
           "name": "claude-sonnet-5-5",
           "context_window": 1000000,
@@ -36,6 +45,15 @@
             "input_per_million": 3.0,
             "output_per_million": 15.0,
             "cache_hit_input_per_million": 0.3
+          }
+        },
+        {
+          "name": "claude-opus-5-6",
+          "context_window": 1000000,
+          "pricing": {
+            "input_per_million": 4.0,
+            "output_per_million": 20.0,
+            "cache_hit_input_per_million": 0.2
           }
         },
         {
@@ -251,8 +269,35 @@
           "name": "gpt-daybreak-blue-latest",
           "context_window": 922000,
           "pricing": {
-            "input_per_million": 4.0,
-            "output_per_million": 20.0,
+            "input_per_million": 5.0,
+            "output_per_million": 30.0,
+            "cache_hit_input_per_million": 0.5
+          }
+        },
+        {
+          "name": "gpt-6.3-astra-law",
+          "context_window": 922000,
+          "pricing": {
+            "input_per_million": 8.0,
+            "output_per_million": 40.0,
+            "cache_hit_input_per_million": 0.4
+          }
+        },
+        {
+          "name": "gpt-6.3-astra-healthcare",
+          "context_window": 922000,
+          "pricing": {
+            "input_per_million": 8.0,
+            "output_per_million": 40.0,
+            "cache_hit_input_per_million": 0.4
+          }
+        },
+        {
+          "name": "gpt-6.3-astra",
+          "context_window": 922000,
+          "pricing": {
+            "input_per_million": 8.0,
+            "output_per_million": 40.0,
             "cache_hit_input_per_million": 0.4
           }
         },
@@ -272,6 +317,15 @@
             "input_per_million": 2.0,
             "output_per_million": 10.0,
             "cache_hit_input_per_million": 0.1
+          }
+        },
+        {
+          "name": "gpt-6.2-cyber",
+          "context_window": 922000,
+          "pricing": {
+            "input_per_million": 40.0,
+            "output_per_million": 200.0,
+            "cache_hit_input_per_million": 2.0
           }
         },
         {
@@ -299,6 +353,15 @@
             "input_per_million": 8.0,
             "output_per_million": 40.0,
             "cache_hit_input_per_million": 0.4
+          }
+        },
+        {
+          "name": "gpt-6.1-terra-healthcare",
+          "context_window": 922000,
+          "pricing": {
+            "input_per_million": 1.0,
+            "output_per_million": 5.0,
+            "cache_hit_input_per_million": 0.05
           }
         },
         {
@@ -344,6 +407,15 @@
             "input_per_million": 10.0,
             "output_per_million": 50.0,
             "cache_hit_input_per_million": 1.0
+          }
+        },
+        {
+          "name": "gpt-6-luna-healthcare",
+          "context_window": 922000,
+          "pricing": {
+            "input_per_million": 0.1,
+            "output_per_million": 0.5,
+            "cache_hit_input_per_million": 0.01
           }
         },
         {
@@ -404,9 +476,9 @@
           "name": "gpt-5.6-sol",
           "context_window": 922000,
           "pricing": {
-            "input_per_million": 4.0,
-            "output_per_million": 20.0,
-            "cache_hit_input_per_million": 0.4
+            "input_per_million": 5.0,
+            "output_per_million": 30.0,
+            "cache_hit_input_per_million": 0.5
           }
         },
         {
@@ -422,18 +494,18 @@
           "name": "gpt-5.6",
           "context_window": 922000,
           "pricing": {
-            "input_per_million": 4.0,
-            "output_per_million": 20.0,
-            "cache_hit_input_per_million": 0.4
+            "input_per_million": 5.0,
+            "output_per_million": 30.0,
+            "cache_hit_input_per_million": 0.5
           }
         },
         {
           "name": "daybreak-blue-latest",
           "context_window": 922000,
           "pricing": {
-            "input_per_million": 4.0,
-            "output_per_million": 20.0,
-            "cache_hit_input_per_million": 0.4
+            "input_per_million": 5.0,
+            "output_per_million": 30.0,
+            "cache_hit_input_per_million": 0.5
           }
         },
         {
@@ -822,6 +894,11 @@
           }
         },
         {
+          "name": "gpt-live-1.2",
+          "context_window": 0,
+          "pricing": null
+        },
+        {
           "name": "gpt-live-1.1",
           "context_window": 0,
           "pricing": null
@@ -1065,6 +1142,15 @@
             "input_per_million": 0.15,
             "output_per_million": 0.5,
             "cache_hit_input_per_million": 0.03
+          }
+        },
+        {
+          "name": "glm-5.4",
+          "context_window": 1000000,
+          "pricing": {
+            "input_per_million": 1.4,
+            "output_per_million": 4.4,
+            "cache_hit_input_per_million": 0.26
           }
         },
         {
@@ -1317,6 +1403,33 @@
       "default_model": "qwen-max",
       "models": [
         {
+          "name": "kimi-k3.1-pro",
+          "context_window": 1048576,
+          "pricing": {
+            "input_per_million": 2.0,
+            "output_per_million": 10.0,
+            "cache_hit_input_per_million": 0.2
+          }
+        },
+        {
+          "name": "kimi-k3",
+          "context_window": 1048576,
+          "pricing": {
+            "input_per_million": 3.0,
+            "output_per_million": 15.0,
+            "cache_hit_input_per_million": 0.3
+          }
+        },
+        {
+          "name": "glm-5.3",
+          "context_window": 1048576,
+          "pricing": {
+            "input_per_million": 1.4,
+            "output_per_million": 4.4,
+            "cache_hit_input_per_million": 0.28
+          }
+        },
+        {
           "name": "glm-5.2",
           "context_window": 1048576,
           "pricing": {
@@ -1342,6 +1455,33 @@
           }
         },
         {
+          "name": "deepseek-v4.1-flash-1017",
+          "context_window": 1000000,
+          "pricing": {
+            "input_per_million": 0.3,
+            "output_per_million": 1.2,
+            "cache_hit_input_per_million": 0.006
+          }
+        },
+        {
+          "name": "deepseek-v4.1-flash",
+          "context_window": 1000000,
+          "pricing": {
+            "input_per_million": 0.3,
+            "output_per_million": 1.2,
+            "cache_hit_input_per_million": 0.006
+          }
+        },
+        {
+          "name": "deepseek-v4-pro-0813",
+          "context_window": 1000000,
+          "pricing": {
+            "input_per_million": 1.32,
+            "output_per_million": 3.96,
+            "cache_hit_input_per_million": 0.132
+          }
+        },
+        {
           "name": "deepseek-v4-pro",
           "context_window": 1000000,
           "pricing": {
@@ -1354,9 +1494,9 @@
           "name": "deepseek-v4-flash-0731",
           "context_window": 1000000,
           "pricing": {
-            "input_per_million": 0.2,
-            "output_per_million": 0.4,
-            "cache_hit_input_per_million": 0.04
+            "input_per_million": 0.44,
+            "output_per_million": 1.32,
+            "cache_hit_input_per_million": 0.044
           }
         },
         {
@@ -1380,6 +1520,11 @@
         },
         {
           "name": "qwen-plus-latest",
+          "context_window": 997952,
+          "pricing": null
+        },
+        {
+          "name": "qwen-plus",
           "context_window": 997952,
           "pricing": null
         },
@@ -1439,9 +1584,32 @@
           }
         },
         {
+          "name": "qwen3.7-flash",
+          "context_window": 991808,
+          "pricing": null
+        },
+        {
+          "name": "qwen3.6-plus",
+          "context_window": 991808,
+          "pricing": null
+        },
+        {
+          "name": "qwen3.6-flash",
+          "context_window": 991808,
+          "pricing": null
+        },
+        {
           "name": "qwen3.5-plus",
           "context_window": 991808,
           "pricing": null
+        },
+        {
+          "name": "qwen3.5-flash",
+          "context_window": 991808,
+          "pricing": {
+            "input_per_million": 0.1,
+            "output_per_million": 0.4
+          }
         },
         {
           "name": "qwen3-next-80b-a3b-thinking",
@@ -1533,14 +1701,6 @@
           }
         },
         {
-          "name": "qwen-plus",
-          "context_window": 129024,
-          "pricing": {
-            "input_per_million": 0.4,
-            "output_per_million": 1.2
-          }
-        },
-        {
           "name": "qwq-plus",
           "context_window": 98304,
           "pricing": {
@@ -1553,7 +1713,8 @@
           "context_window": 30720,
           "pricing": {
             "input_per_million": 1.6,
-            "output_per_million": 6.4
+            "output_per_million": 6.4,
+            "cache_hit_input_per_million": 0.32
           }
         },
         {
@@ -1615,6 +1776,14 @@
       "default_model": "gemini-2.5-pro",
       "models": [
         {
+          "name": "lyria-4",
+          "context_window": 1048576,
+          "pricing": {
+            "input_per_million": 0.0,
+            "output_per_million": 0.0
+          }
+        },
+        {
           "name": "genie-4",
           "context_window": 1048576,
           "pricing": {
@@ -1629,6 +1798,15 @@
             "input_per_million": 2.0,
             "output_per_million": 12.0,
             "cache_hit_input_per_million": 0.2
+          }
+        },
+        {
+          "name": "gemini-helium",
+          "context_window": 1048576,
+          "pricing": {
+            "input_per_million": 1.5,
+            "output_per_million": 7.5,
+            "cache_hit_input_per_million": 0.075
           }
         },
         {
@@ -1671,18 +1849,18 @@
           "name": "gemini-4-carbon",
           "context_window": 1048576,
           "pricing": {
-            "input_per_million": 2.0,
-            "output_per_million": 10.0,
-            "cache_hit_input_per_million": 0.1
+            "input_per_million": 4.0,
+            "output_per_million": 20.0,
+            "cache_hit_input_per_million": 0.2
           }
         },
         {
           "name": "gemini-4-argon",
           "context_window": 1048576,
           "pricing": {
-            "input_per_million": 2.0,
-            "output_per_million": 10.0,
-            "cache_hit_input_per_million": 0.1
+            "input_per_million": 4.0,
+            "output_per_million": 20.0,
+            "cache_hit_input_per_million": 0.2
           }
         },
         {
@@ -1783,6 +1961,14 @@
           }
         },
         {
+          "name": "gemini-decision-2",
+          "context_window": 262144,
+          "pricing": {
+            "input_per_million": 0.1,
+            "output_per_million": 0.0
+          }
+        },
+        {
           "name": "gemini-decision-1",
           "context_window": 262144,
           "pricing": {
@@ -1823,11 +2009,36 @@
           }
         },
         {
+          "name": "gemini-nano-banana-3",
+          "context_window": 131072,
+          "pricing": {
+            "input_per_million": 1.5,
+            "output_per_million": 7.5
+          }
+        },
+        {
           "name": "gemini-nano-banana-2.1",
           "context_window": 131072,
           "pricing": {
             "input_per_million": 1.5,
             "output_per_million": 7.5
+          }
+        },
+        {
+          "name": "gemini-live-1",
+          "context_window": 131072,
+          "pricing": {
+            "input_per_million": 0.75,
+            "output_per_million": 4.5,
+            "cache_hit_input_per_million": 0.0375
+          }
+        },
+        {
+          "name": "gemini-4-live",
+          "context_window": 131072,
+          "pricing": {
+            "input_per_million": 0.75,
+            "output_per_million": 4.5
           }
         },
         {
@@ -1855,6 +2066,11 @@
           }
         },
         {
+          "name": "gemini-4-live-translate",
+          "context_window": 16384,
+          "pricing": null
+        },
+        {
           "name": "gemini-gemma-2-9b-it",
           "context_window": 8192,
           "pricing": {
@@ -1879,6 +2095,15 @@
           "name": "veo-3.1-fast-generate-001",
           "context_window": 1024,
           "pricing": null
+        },
+        {
+          "name": "gemini-live-duplex-1",
+          "context_window": 0,
+          "pricing": {
+            "input_per_million": 1.5,
+            "output_per_million": 7.5,
+            "cache_hit_input_per_million": 0.075
+          }
         }
       ],
       "mainland_accessible": false,
@@ -1894,6 +2119,11 @@
       "default_model": "qwen/qwen3.8-27b",
       "models": [
         {
+          "name": "minimaxai/minimax-m2.7",
+          "context_window": 196608,
+          "pricing": null
+        },
+        {
           "name": "qwen/qwen3.8-27b",
           "context_window": 131072,
           "pricing": {
@@ -1905,28 +2135,33 @@
           "name": "openai/gpt-oss-safeguard-20b",
           "context_window": 131072,
           "pricing": {
-            "input_per_million": 0.075,
-            "output_per_million": 0.3,
-            "cache_hit_input_per_million": 0.0375
+            "input_per_million": 0.17,
+            "output_per_million": 0.36,
+            "cache_hit_input_per_million": 0.09
           }
         },
         {
           "name": "openai/gpt-oss-20b",
           "context_window": 131072,
           "pricing": {
-            "input_per_million": 0.075,
-            "output_per_million": 0.3,
-            "cache_hit_input_per_million": 0.0375
+            "input_per_million": 0.17,
+            "output_per_million": 0.36,
+            "cache_hit_input_per_million": 0.09
           }
         },
         {
           "name": "openai/gpt-oss-120b",
           "context_window": 131072,
           "pricing": {
-            "input_per_million": 0.15,
-            "output_per_million": 0.6,
-            "cache_hit_input_per_million": 0.075
+            "input_per_million": 0.33,
+            "output_per_million": 0.71,
+            "cache_hit_input_per_million": 0.165
           }
+        },
+        {
+          "name": "meta-models/muse-spark-open",
+          "context_window": 131072,
+          "pricing": null
         },
         {
           "name": "canopylabs/orpheus-v1-english",
@@ -1974,6 +2209,15 @@
             "input_per_million": 1.4,
             "output_per_million": 4.4,
             "cache_hit_input_per_million": 0.14
+          }
+        },
+        {
+          "name": "zai-glm-5-4",
+          "context_window": 1048576,
+          "pricing": {
+            "input_per_million": 1.4,
+            "output_per_million": 4.4,
+            "cache_hit_input_per_million": 0.18
           }
         },
         {
@@ -2037,6 +2281,51 @@
             "input_per_million": 0.7,
             "output_per_million": 2.1,
             "cache_hit_input_per_million": 0.07
+          }
+        },
+        {
+          "name": "mistral-5-nano",
+          "context_window": 1048576,
+          "pricing": {
+            "input_per_million": 0.105,
+            "output_per_million": 0.3,
+            "cache_hit_input_per_million": 0.0125
+          }
+        },
+        {
+          "name": "mistral-5-flash",
+          "context_window": 1048576,
+          "pricing": {
+            "input_per_million": 0.21,
+            "output_per_million": 0.6,
+            "cache_hit_input_per_million": 0.025
+          }
+        },
+        {
+          "name": "mistral-5-0-nano",
+          "context_window": 1048576,
+          "pricing": {
+            "input_per_million": 0.105,
+            "output_per_million": 0.3,
+            "cache_hit_input_per_million": 0.0125
+          }
+        },
+        {
+          "name": "mistral-5-0-flash",
+          "context_window": 1048576,
+          "pricing": {
+            "input_per_million": 0.21,
+            "output_per_million": 0.6,
+            "cache_hit_input_per_million": 0.025
+          }
+        },
+        {
+          "name": "glm-5-latest",
+          "context_window": 1048576,
+          "pricing": {
+            "input_per_million": 1.4,
+            "output_per_million": 4.4,
+            "cache_hit_input_per_million": 0.14
           }
         },
         {
@@ -2193,24 +2482,6 @@
           }
         },
         {
-          "name": "ministral-3b-latest",
-          "context_window": 262144,
-          "pricing": {
-            "input_per_million": 0.1,
-            "output_per_million": 0.1,
-            "cache_hit_input_per_million": 0.01
-          }
-        },
-        {
-          "name": "ministral-3b-2512",
-          "context_window": 262144,
-          "pricing": {
-            "input_per_million": 0.1,
-            "output_per_million": 0.1,
-            "cache_hit_input_per_million": 0.01
-          }
-        },
-        {
           "name": "ministral-3-8b-2512",
           "context_window": 262144,
           "pricing": {
@@ -2281,6 +2552,24 @@
           }
         },
         {
+          "name": "mistral-code-latest",
+          "context_window": 256000,
+          "pricing": {
+            "input_per_million": 0.3,
+            "output_per_million": 0.9,
+            "cache_hit_input_per_million": 0.03
+          }
+        },
+        {
+          "name": "mistral-code-fim-latest",
+          "context_window": 256000,
+          "pricing": {
+            "input_per_million": 0.3,
+            "output_per_million": 0.9,
+            "cache_hit_input_per_million": 0.03
+          }
+        },
+        {
           "name": "mistral-code-agent-latest",
           "context_window": 256000,
           "pricing": {
@@ -2326,6 +2615,42 @@
           }
         },
         {
+          "name": "codestral-latest",
+          "context_window": 256000,
+          "pricing": {
+            "input_per_million": 0.3,
+            "output_per_million": 0.9,
+            "cache_hit_input_per_million": 0.03
+          }
+        },
+        {
+          "name": "codestral-2508",
+          "context_window": 256000,
+          "pricing": {
+            "input_per_million": 0.3,
+            "output_per_million": 0.9,
+            "cache_hit_input_per_million": 0.03
+          }
+        },
+        {
+          "name": "ministral-3b-latest",
+          "context_window": 131072,
+          "pricing": {
+            "input_per_million": 0.1,
+            "output_per_million": 0.1,
+            "cache_hit_input_per_million": 0.01
+          }
+        },
+        {
+          "name": "ministral-3b-2512",
+          "context_window": 131072,
+          "pricing": {
+            "input_per_million": 0.1,
+            "output_per_million": 0.1,
+            "cache_hit_input_per_million": 0.01
+          }
+        },
+        {
           "name": "ministral-3-3b-2512",
           "context_window": 131072,
           "pricing": {
@@ -2344,47 +2669,11 @@
           }
         },
         {
-          "name": "mistral-code-latest",
-          "context_window": 128000,
-          "pricing": {
-            "input_per_million": 0.3,
-            "output_per_million": 0.9,
-            "cache_hit_input_per_million": 0.03
-          }
-        },
-        {
-          "name": "mistral-code-fim-latest",
-          "context_window": 128000,
-          "pricing": {
-            "input_per_million": 0.3,
-            "output_per_million": 0.9,
-            "cache_hit_input_per_million": 0.03
-          }
-        },
-        {
-          "name": "codestral-latest",
-          "context_window": 128000,
-          "pricing": {
-            "input_per_million": 0.3,
-            "output_per_million": 0.9,
-            "cache_hit_input_per_million": 0.03
-          }
-        },
-        {
-          "name": "codestral-2508",
-          "context_window": 128000,
-          "pricing": {
-            "input_per_million": 0.3,
-            "output_per_million": 0.9,
-            "cache_hit_input_per_million": 0.03
-          }
-        },
-        {
           "name": "voxtral-small-latest",
           "context_window": 32768,
           "pricing": {
             "input_per_million": 0.1,
-            "output_per_million": 0.4,
+            "output_per_million": 0.3,
             "cache_hit_input_per_million": 0.01
           }
         },
@@ -2393,7 +2682,7 @@
           "context_window": 32768,
           "pricing": {
             "input_per_million": 0.1,
-            "output_per_million": 0.4,
+            "output_per_million": 0.3,
             "cache_hit_input_per_million": 0.01
           }
         },
