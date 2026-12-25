@@ -385,16 +385,23 @@ def discover_provider(meta: dict, litellm: dict) -> tuple[list[dict], list[str]]
 
 
 def pick_default_model(meta: dict, models: list[dict]) -> str:
-    """First preferred key that survived discovery, else the largest model."""
+    """First preferred key that survived discovery, else the largest model.
+
+    Only models that carry pricing are eligible: validate_providers.py
+    requires a priced default for every keyed provider, and the catalog
+    stalled for weeks when a preferred model was delisted and the fallback
+    picked a larger unpriced one (jeffkit/recursive-providers#7).
+    """
     if meta.get("manual"):
         return meta.get("default_model", models[0]["name"] if models else "")
-    names = {m["name"] for m in models}
+    priced = [m for m in models if m.get("pricing")]
+    names = {m["name"] for m in priced}
     for pref in meta.get("preferred", []):
         pref_name = pref.split("/", 1)[1] if "/" in pref else pref
         if pref_name in names:
             return pref_name
-    if models:
-        return max(models, key=lambda m: m.get("context_window", 0))["name"]
+    if priced:
+        return max(priced, key=lambda m: m.get("context_window", 0))["name"]
     return ""
 
 
