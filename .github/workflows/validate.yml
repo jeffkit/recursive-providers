@@ -2,9 +2,9 @@ name: Validate providers.json
 
 on:
   push:
-    paths: ['providers.json']
+    paths: ['providers.json', 'scripts/**']
   pull_request:
-    paths: ['providers.json']
+    paths: ['providers.json', 'scripts/**']
   # Freshness watch: sync.yml pushes with GITHUB_TOKEN, and push events
   # triggered by GITHUB_TOKEN do not start new workflow runs — so this
   # scheduled run is what actually catches a stalled sync (stale
@@ -19,6 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Unit tests
+        run: python3 -m unittest scripts/test_sync_providers.py -v
 
       - name: Validate structure and pricing sanity
         run: python3 scripts/validate_providers.py
