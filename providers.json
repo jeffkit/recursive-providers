@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T15:59:39Z",
+  "updated_at": "2027-01-01T16:22:59Z",
   "source_url": "https://raw.githubusercontent.com/jeffkit/recursive-providers/main/providers.json",
   "providers": [
     {
@@ -1822,9 +1822,9 @@
           "name": "gemini-flash-latest",
           "context_window": 1048576,
           "pricing": {
-            "input_per_million": 0.75,
-            "output_per_million": 3.75,
-            "cache_hit_input_per_million": 0.075
+            "input_per_million": 1.5,
+            "output_per_million": 7.5,
+            "cache_hit_input_per_million": 0.15
           }
         },
         {
@@ -1867,9 +1867,9 @@
           "name": "gemini-3.8-flash",
           "context_window": 1048576,
           "pricing": {
-            "input_per_million": 0.75,
-            "output_per_million": 3.75,
-            "cache_hit_input_per_million": 0.075
+            "input_per_million": 1.5,
+            "output_per_million": 7.5,
+            "cache_hit_input_per_million": 0.15
           }
         },
         {
@@ -1885,9 +1885,9 @@
           "name": "gemini-3.6-flash",
           "context_window": 1048576,
           "pricing": {
-            "input_per_million": 0.75,
-            "output_per_million": 3.75,
-            "cache_hit_input_per_million": 0.075
+            "input_per_million": 1.5,
+            "output_per_million": 7.5,
+            "cache_hit_input_per_million": 0.15
           }
         },
         {
@@ -3031,6 +3031,15 @@
             "input_per_million": 1.25,
             "output_per_million": 2.5,
             "cache_hit_input_per_million": 0.2
+          }
+        },
+        {
+          "name": "grok-5-beta",
+          "context_window": 576000,
+          "pricing": {
+            "input_per_million": 1.0,
+            "output_per_million": 3.0,
+            "cache_hit_input_per_million": 0.1
           }
         },
         {
