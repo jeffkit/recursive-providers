@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T16:22:59Z",
+  "updated_at": "2027-01-02T15:06:37Z",
   "source_url": "https://raw.githubusercontent.com/jeffkit/recursive-providers/main/providers.json",
   "providers": [
     {
@@ -1876,9 +1876,9 @@
           "name": "gemini-3.7-flash",
           "context_window": 1048576,
           "pricing": {
-            "input_per_million": 0.75,
-            "output_per_million": 3.75,
-            "cache_hit_input_per_million": 0.075
+            "input_per_million": 1.5,
+            "output_per_million": 7.5,
+            "cache_hit_input_per_million": 0.15
           }
         },
         {
